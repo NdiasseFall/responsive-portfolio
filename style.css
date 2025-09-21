@@ -1,0 +1,619 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    list-style: none;
+    box-sizing: border-box;
+    color: white;
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: normal;
+    font-style: normal;
+}
+body {
+    background-color: black;
+}
+header .nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+}
+.nav span a {
+    text-transform: uppercase;
+    font-size: 25px;
+}
+.nav ol {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.nav ol li a {
+    opacity: 0.5;
+}
+.nav ol li a::after {
+    content: "";
+    display: block;
+    width: 0;
+    height: 2px;
+    position: relative;
+    background: #d3e97a;
+    transition: ease 0.5s;
+    margin-top: 5px;
+}
+.nav ol li a:hover::after {
+    width: 100%;
+}
+.nav ol li a:hover {
+    color: #d3e97a;
+    opacity: 1;
+}
+.nav div {
+    display: none;
+}
+main section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px 0 40px 0;
+}
+section .hello {
+    width: 50%;
+}
+section .hello h1 {
+    text-transform: uppercase;
+    font-size: 50px;
+}
+section .hello p {
+    opacity: 0.5;
+    line-height: 30px;
+    margin-bottom: 20px;
+}
+section .btn {
+    display: flex;
+    align-items: center;
+}
+section .btn button {
+    padding: 15px;
+    border-radius: 25px;
+    border: none;
+    background-color: #d3e97a;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: ease-out 0.3s;
+}
+section .btn button:hover {
+    background-color: #fff;
+    transform: translateY(-5px);
+}
+section .btn button a,
+.A_propos div .btn button a {
+    color: black;
+}
+section .btn ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-left: 10px;
+}
+
+section .btn ul a {
+    background-color: #222222;
+    font-size: 20px;
+    padding: 8px;
+    border-radius: 80px;
+}
+section .btn ul a i {
+    color: #d3e97a;
+}
+section .photo img {
+    width: 400px;
+    height: 400px;
+    border-radius: 16px;
+}
+hr {
+    opacity: 0.5;
+}
+main .projets {
+    flex-direction: column;
+    margin: 4% 8%;
+    align-items: start;
+}
+.active::after {
+    content: "";
+    display: block;
+    width: 100%;
+    height: 2px;
+    background: #d3e97a;
+    position: relative;
+    margin-top: 5px;
+}
+.projets .titre {
+    width: 70%;
+    margin-bottom: 50px;
+}
+
+.projets .titre h2 {
+    font-size: 45px;
+    margin-top: 20px;
+    text-transform: uppercase;
+}
+.projets .titre p {
+    opacity: 0.5;
+    padding-top: 15px;
+    line-height: 25px;
+}
+.projets .cartes {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.projets .card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.projets .card .divImg {
+    padding: 50px 30px;
+    background-color: #222222;
+    border-radius: 12px;
+}
+.projets .card .divImg img {
+    width: 500px;
+}
+
+.projets .card .desc .para {
+    opacity: 0.5;
+    padding: 15px 0;
+}
+.projets .card .desc .paraInfo {
+    padding: 10px 0;
+}
+.projets .card .desc div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+}
+.projets .card .desc .lien {
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+}
+.projets .card .desc a,
+i {
+    color: #d3e97a;
+}
+.A_propos {
+    justify-content: space-evenly;
+    align-items: start;
+    margin: 50px 30px 150px 30px;
+}
+.A_propos div:first-child h2 {
+    font-size: 45px;
+    text-transform: uppercase;
+    margin-right: 50px;
+}
+.A_propos div:last-child {
+    width: 50%;
+}
+.A_propos div:last-child p {
+    font-size: 14px;
+    opacity: 0.5;
+    line-height: 20px;
+    margin: 20px 0;
+}
+.A_propos div:last-child a {
+    display: block;
+    width: max-content;
+    color: #d3e97a;
+}
+/* page a propos */
+main .imgPre img {
+    width: 60%;
+    height: 500px;
+    object-fit: cover;
+}
+main .capacity div:last-child {
+    width: 50%;
+}
+main .capacity div .skill {
+    width: 100%;
+}
+main .capacity div:last-child ul {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+main .capacity div:last-child ul li {
+    padding: 10px;
+    border: #ffffff64 1px solid;
+    border-radius: 25px;
+    margin-bottom: 10px;
+}
+main .experience {
+    margin: 50px 30px 100px 30px;
+}
+main .experience .mesExp .exp1 {
+    margin-bottom: 40px;
+}
+main .experience .mesExp .exp2 {
+    width: 100%;
+}
+/* page index */
+footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    margin: 50px 0;
+}
+footer section {
+    display: flex;
+    align-items: start;
+    justify-content: space-evenly;
+    width: 100%;
+}
+footer div form {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+form input {
+    width: 100%;
+    padding: 10px;
+    background-color: #222222;
+    border: none;
+    margin-bottom: 20px;
+}
+textarea {
+    background-color: #222222;
+    border: none;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+form button {
+    width: 100px;
+    padding: 10px;
+    border-radius: 10px;
+    background-color: #d3e97a;
+    border: none;
+    color: black;
+    text-transform: uppercase;
+}
+footer .text {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.text:first-child div h2 {
+    font-size: 45px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+.text:first-child div p {
+    opacity: 0.5;
+    padding: 4px;
+}
+.text:first-child div p a {
+    text-decoration: underline;
+}
+.text:first-child div div {
+    margin-top: 30px;
+}
+.text:first-child div div i {
+    font-size: 25px;
+}
+footer .copy p {
+    margin-left: 150px;
+}
+@media only screen and (max-width: 600px) {
+    section .hello h1 {
+        font-size: 25px;
+    }
+    .nav ol {
+        display: none;
+    }
+    .nav div {
+        display: block;
+        font-size: 35px;
+    }
+    section .photo img {
+        width: 400px;
+        height: 400px;
+    }
+    main section {
+        flex-direction: column;
+    }
+    section .hello {
+        width: 80%;
+        margin-bottom: 25px;
+    }
+    .hello h1 {
+        font-size: 10px;
+        text-transform: lowercase;
+    }
+    main .projets {
+        align-items: center;
+    }
+    .projets .titre {
+        width: 100%;
+    }
+    .projets .titre h2 {
+        font-size: 35px;
+    }
+    .projets .card {
+        flex-direction: column;
+    }
+    .projets .card .divImg {
+        padding: 25px 15px;
+    }
+    .projets .card .divImg img {
+        width: 100%;
+    }
+
+    .A_propos div:first-child h2 {
+        font-size: 35px;
+        margin-bottom: 20px;
+    }
+    .A_propos div:last-child {
+        width: 100%;
+    }
+    footer section {
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 20px;
+    }
+    footer section .text div {
+        align-items: center;
+        justify-content: center;
+    }
+    form {
+        margin: 40px;
+    }
+    form input {
+        width: 100%;
+    }
+    textarea {
+        width: 100%;
+    }
+    .text:first-child div h2 {
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+    .text:first-child div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 25px;
+    }
+    .text:first-child div div {
+        flex-direction: row;
+        gap: 20px;
+    }
+    footer .copy p {
+        margin-left: 40px;
+    }
+    /* page a propos */
+    main .otherP {
+        margin: 50px 30px 70px;
+    }
+    main .otherP div .btn {
+        margin: 30px 0 0 0;
+    }
+    .capacity {
+        margin: 50px 30px 60px 30px;
+    }
+    main .capacity .divC {
+        width: 80% !important;
+        margin-top: 0 !important;
+    }
+    .capacity .divC .skill {
+        margin: 0;
+    }
+    .experience {
+        margin: 50px 30px 60px 30px !important;
+    }
+    .experience .mesExp .exp2 {
+        margin: 0;
+    }
+    /* le menu burger */
+    header .hamburger + label span {
+        display: flex;
+    }
+}
+@media only screen and (max-width: 768px) {
+    section .photo img {
+        width: 300px;
+        height: 300px;
+    }
+    .projets .card .divImg img {
+        width: 300px;
+    }
+    .desc .para {
+        width: 200px; /* Définir une largeur fixe */
+        white-space: nowrap; /* Empêche le retour à la ligne */
+        overflow: hidden; /* Cache le texte qui dépasse */
+        text-overflow: ellipsis; /* Ajoute "..." à la fin du texte tronqué */
+    }
+    .A_propos {
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        gap: 25px;
+    }
+    .A_propos h2 {
+        font-size: 35px;
+    }
+    .A_propos div:last-child {
+        width: 100%;
+        margin: 25px;
+    }
+    footer section {
+        flex-direction: column;
+        align-items: center;
+        justify-content: start;
+        gap: 50px;
+        margin-bottom: 35px;
+    }
+}
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/*************ICONE HAMBURGER*******************/
+input[type="checkbox"] {
+    position: absolute;
+    left: -100vw;
+}
+
+.hamburger + label {
+    cursor: pointer;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    top: 1rem;
+    right: 1rem; /* changé de left à right */
+    z-index: 1;
+}
+
+.hamburger + label span {
+    display: none;
+    background: #d3e97a;
+    width: 40px;
+    height: 5px;
+    position: relative;
+}
+
+.hamburger + label span::before,
+.hamburger + label span::after {
+    position: absolute;
+    background: #d3e97a;
+    width: inherit;
+    height: inherit;
+    content: "";
+}
+
+.hamburger + label span::before {
+    top: -10px;
+}
+.hamburger + label span::after {
+    top: 10px;
+}
+
+.hamburger:checked + label span {
+    background: transparent;
+}
+
+.hamburger:checked + label span::after,
+.hamburger:checked + label span::before {
+    top: 0;
+}
+
+.hamburger:checked + label span::before {
+    transform: rotate(45deg);
+}
+
+.hamburger:checked + label span::after {
+    transform: rotate(-45deg);
+}
+/*************ICONE HAMBURGER*******************/
+
+/*************MENU SLIDE*******************/
+nav {
+    position: fixed;
+    right: 0; /* changé de left à right */
+    top: 0;
+    height: 100%;
+    width: min(50%, 300px);
+    background: rgba(0, 0, 0, 0.8);
+    transform: translateX(100%); /* changé de -100% à 100% */
+    will-change: transform;
+}
+nav ul {
+    list-style-type: none;
+    padding-left: 25px;
+    margin-top: 8rem;
+}
+
+nav ul li {
+    margin: 3rem;
+}
+
+nav a {
+    font-size: 1.25rem;
+    color: #d3e97a;
+    opacity: 0;
+    visibility: hidden;
+}
+
+.hamburger:checked + label ~ nav {
+    transform: unset; /*on revient à l'état initial*/
+}
+
+.hamburger:checked + label ~ nav a {
+    visibility: visible;
+    opacity: 1;
+}
+
+/*************MENU SLIDE*******************/
+
+/*************Accessibilité*******************/
+/* .hamburger:focus-visible ~ label,
+nav a:focus-visible,
+nav a:focus {
+    outline: 2px solid #d3e97a;
+    outline-offset: 4px;
+} */
+
+/* .hamburger:not(:focus-visible) ~ label,
+nav a:not(:focus):focus-visible {
+    outline: none;
+} */
+
+/* .hamburger:not(:focus-visible):focus ~ label {
+    box-shadow: 0 0 0 4px hsl(248, 78%, 58%);
+} */
+
+@media (prefers-reduced-motion: no-preference) {
+    .hamburger + label span {
+        transition: background 10ms 300ms;
+    }
+    .hamburger + label span::before,
+    .hamburger + label span::after {
+        transition: top 300ms 350ms, transform 300ms 50ms;
+    }
+    .hamburger:checked + label span::after,
+    .hamburger:checked + label span::before {
+        transition: top 300ms 50ms, transform 300ms 350ms;
+    }
+
+    .hamburger:focus-visible ~ label,
+    nav a:focus-visible,
+    nav a:focus {
+        transition: outline-offset 0.25s ease;
+    }
+
+    nav {
+        transition: transform 0.5s;
+    }
+    nav a {
+        transition: visibility 500ms, opacity 500ms 300ms;
+    }
+}
+
+/*************Accessibilité*******************/
